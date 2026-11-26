@@ -5,6 +5,8 @@ A dream vacation in exactly one emoji: a desert island, no meetings,
 no notifications, no "quick sync" -- just sand, sea, and the out-of-
 office reply of your dreams.
 
+One emoji has to make a stranger want to book the flight: the island does the work, and the meetings stay behind.
+
 Writes the emoji to entry.txt in the output directory, taken from
 MAKEFUN_OUTPUT_DIR (default /output) or from the first argument.
 """
